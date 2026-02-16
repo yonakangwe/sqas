@@ -1,0 +1,75 @@
+ h1 {
+     text-align: center;
+     color: #2c3e50;
+ }
+
+ .checklist {
+     background: #fff;
+     border-radius: 12px;
+     padding: 25px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+ }
+
+ .item {
+     margin-bottom: 20px;
+     padding: 15px;
+     border-left: 5px solid #0d612a;
+     border-right: 1px solid #0d612a;
+     background-color: #fcf0f0;
+     border-radius: 6px;
+     opacity: 0;
+     transform: translateX(-20px);
+     animation: slideFadeIn 0.6s ease forwards;
+     transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+ }
+
+ .item:hover {
+     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+     transform: translateX(5px);
+     background-color: #f8f8f8;
+ }
+
+ @keyframes slideFadeIn {
+     to {
+         opacity: 1;
+         transform: translateX(0);
+     }
+ }
+
+ .delay-1 {
+     animation-delay: 0.1s;
+ }
+
+ .delay-2 {
+     animation-delay: 0.2s;
+ }
+
+ .delay-3 {
+     animation-delay: 0.3s;
+ }
+
+ .delay-4 {
+     animation-delay: 0.4s;
+ }
+
+ .delay-5 {
+     animation-delay: 0.5s;
+ }
+
+ .delay-6 {
+     animation-delay: 0.6s;
+ }
+
+ .btn-back {
+     background-color: #0d612a;
+     color: white !important;
+     border-radius: 6px;
+     padding: 6px 14px;
+     transition: background-color 0.3s ease;
+ }
+
+ .btn-back:hover {
+     background-color: #0a4c1f;
+     text-decoration: none;
+     color: #fff;
+ }

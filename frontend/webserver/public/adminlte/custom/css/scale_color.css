@@ -1,0 +1,19 @@
+.bg-color-very-weak {
+    background-color: #ff9f00;
+}
+
+.bg-color-weak {
+    background-color: #fe0000;
+}
+
+.bg-color-satisfactory {
+    background-color: #fbe200;
+}
+
+.bg-color-good {
+    background-color: #c7db05;
+}
+
+.bg-color-very-good {
+    background-color: #75c318;
+}

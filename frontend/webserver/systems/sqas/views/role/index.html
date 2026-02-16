@@ -1,0 +1,95 @@
+{{define "css"}}
+<!-- DataTables js-->
+<link rel="stylesheet" href="/adminlte/plugins/datatables-bs4/css/dataTables.bootstrap4.min.css">
+<link rel="stylesheet" href="/adminlte/plugins/datatables-responsive/css/responsive.bootstrap4.min.css">
+{{ end }}
+{{define "content"}}
+<div class="container-fluid">
+
+    <div class="card">
+        <div class="card-header">
+            <div class="my-1 float-left">
+                <h5 class="my-1 float-left"><i class="fa-regular fa-rectangle-list"></i>&nbsp;{{trans
+                    "role.model_plural"}}</h5>
+                <br><br>
+            </div>
+            <div class="btn-group btn-group-sm my-1 float-right" role="group">
+                <a href="/library/role/create" class="btn btn-success">
+                    <i class=" fas fa-fw fa-plus mr-1" aria-hidden="true"></i> {{trans "role.create"}}
+                </a>
+            </div>
+        </div>
+
+        <div class="card-body">
+            <table id="datatable" class="table table-bordered table-striped">
+                <thead>
+                    <tr>
+                        <th>{{trans "universal_label.s_no"}}</th>
+                        <th>{{trans "role.name_label"}}</th>
+                        <th>{{trans "role.description_label"}}</th>
+                        <th>{{trans "universal_label.action"}}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{range $index, $value := .data}}
+                    <tr>
+                        <td scope="row" style="width:5%">{{add $index 1}}</td>
+                        <td>{{$value.Name}}</td>
+                        <td>{{$value.Description}}</td>
+                        <td style="width:10%">
+                            <div class="dropdown dropleft float-right">
+                                <button class="btn btn-primary dropdown-toggle btn-sm" type="button"
+                                    id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true"
+                                    aria-expanded="false">
+                                    {{trans "universal_label.select_action"}}
+                                </button>
+                                <div class="dropdown-menu p-2" aria-labelledby="dropdownMenuButton"
+                                    style="max-height: 200px; overflow-y: auto;">
+                                    <a href="/library/role/show/{{ $value.ID }}"
+                                        class="dropdown-item btn btn-block btn-sm bg-primary">
+                                        {{trans "role.show"}}
+                                    </a>
+                                    <a href="/library/role/edit/{{ $value.ID }}"
+                                        class="dropdown-item btn btn-block btn-sm bg-warning">
+                                        {{trans "role.edit"}}
+                                    </a>
+                                    <a href="/library/role/delete/{{ $value.ID }}"
+                                        class="dropdown-item btn btn-block btn-sm bg-danger"
+                                        onclick="return confirm('Are you sure?')">
+                                        {{trans "role.delete"}}
+                                    </a>
+                                </div>
+
+                            </div>
+
+                        </td>
+
+                    </tr>
+
+                    {{end}}
+
+                </tbody>
+            </table>
+        </div>
+        <!-- /.card-body -->
+    </div>
+    <!-- /.card -->
+</div>
+{{end}}
+
+{{ define "js"}}
+<!-- DataTables -->
+<script src="/adminlte/plugins/datatables/jquery.dataTables.min.js"></script>
+<script src="/adminlte/plugins/datatables-bs4/js/dataTables.bootstrap4.min.js"></script>
+<script src="/adminlte/plugins/datatables-responsive/js/dataTables.responsive.min.js"></script>
+<script src="/adminlte/plugins/datatables-responsive/js/responsive.bootstrap4.min.js"></script>
+<!-- page script -->
+<script>
+    $(function () {
+        $("#datatable").DataTable({
+            "responsive": true,
+            "autoWidth": false,
+        });
+    });
+</script>
+{{end}}

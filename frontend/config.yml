@@ -1,0 +1,23 @@
+webserver:
+  host: 127.0.0.1 #localhost ip address
+  url: http://127.0.0.1 #server ip address
+  port: 4621 #port
+  name: LIBRARY FRONTEND
+  domain: http://127.0.0.1
+
+database:
+  name: library #database name
+  user: postgres #username
+  password: postgres #postgres password
+  port: 5432 #postgresql default port
+
+secret:
+  secret: 0ifp5bw(!1j8bq#2bwd24)bn!0$gco6hhoce^!7tmprdaf$1z7
+
+privateKeys:
+  - systemName: "library_frontend"
+    keyPath: "./.storage/keys/library_frontend_private_key.pem"
+
+publicKeys:
+  - systemName: "library_backend"
+    keyPath: "./.storage/keys/library_backend_public_key.pem"

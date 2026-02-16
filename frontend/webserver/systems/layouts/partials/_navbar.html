@@ -1,0 +1,70 @@
+<!-- Left navbar links -->
+<ul class="navbar-nav">
+  <li class="nav-item">
+    <a class="nav-link" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a>
+  </li>
+  <li class="nav-item d-none d-sm-inline-block">
+    <a href="/sqastz/home" class="nav-link">{{ trans "navbar.home" }} : </a>
+  </li>
+  <li class="nav-item d-none d-sm-inline-block">
+    <a href="" class="nav-link">{{ .geographical_level }} | {{ .location_geographical_level_name }} | {{ .default_role }} | {{ .school_name }}</a>
+  </li>
+</ul>
+
+<!-- Right navbar links -->
+<ul class="navbar-nav ml-auto">
+  <!-- UserLogout Dropdown Menu -->
+  <li class="nav-item dropdown">
+    <a class="nav-link" data-toggle="dropdown" href="#">
+      {{if .userphoto}}
+      <img src="{{ .userphoto }}" style="height: 20px; width: 20px;" alt="user-image" class="img-size-50 mr-3 img-circle">
+        {{ else }}
+        <img src="/adminlte/dist/img/avatar.png" style="height: 20px; width: 20px;" alt="user-image" class="img-size-50 mr-3 img-circle">
+      {{ end }}
+      <span class="fas fa-caret-down"></span>
+    </a>
+
+
+ 
+    <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
+      <a href="/sqastz/user-profile/create" class="dropdown-item">
+        <div class="media">
+          <div class="media-body">
+            <h3 class="dropdown-item-title">
+              {{trans "leftnavbar.profile"}}
+              <span class="float-right text-sm text-green"><i class="fa fa-user"></i></span>
+            </h3>
+            <p class="text-sm text-muted"><i class="fa fa-user green"></i> &nbsp; {{trans "leftnavbar.profile"}}</p>
+          </div>
+        </div>
+      </a>
+      <div class="dropdown-divider"></div>
+      <a href="/auth/sqastz/logout" class="dropdown-item" role="button">
+        <div class="media">
+          <div class="media-body">
+            <h3 class="dropdown-item-title">
+              {{ trans "navbar.logout" }}
+              <span class="float-right text-sm text-danger"><i class="fas fa-star"></i></span>
+            </h3>
+            <p class="text-sm text-muted"><i class="fas fa-power-off red"></i> {{ trans "navbar.logout" }}</p>
+          </div>
+        </div>
+      </a>
+  </li>
+
+
+    <li class="nav-item">
+      <input type="checkbox" name="my-checkbox"  id="toggle-switch" checked data-bootstrap-switch>
+    </li>
+  
+  
+  <!-- Notifications Dropdown Menu -->
+  <li class="nav-item dropdown">
+  <li class="nav-item">
+    <a class="nav-link" data-widget="fullscreen" href="#" role="button">
+      <i class="fas fa-expand-arrows-alt"></i>
+    </a>
+  </li>
+  </li>
+
+</ul>

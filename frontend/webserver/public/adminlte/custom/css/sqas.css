@@ -1,0 +1,216 @@
+/* ========= GLOBAL ========== */
+body {
+  background-color: #f8f9fa;
+}
+
+/* ========= CARD ========== */
+.card {
+  border: 1px solid #0f7e56;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background-color: #ffffff;
+  border-radius: 6px;
+}
+
+.card-header {
+  background: linear-gradient(to right, #0f7e56, #119966);
+  color: white;
+  border-bottom: 2px solid #0f7e56;
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+.card-header h3 i,
+.card-header h5 i {
+  margin-right: 0.5rem;
+}
+
+/* ========= BUTTONS ========== */
+.btn-primary,
+.btn-edit-green {
+  background-color: #0f7e56;
+  border-color: #0f7e56;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 4px;
+  padding: 6px 12px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-edit-lime {
+  background-color: #69b41e;
+  color: #fff !important;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-edit-lime:hover {
+  background-color: #58a117;
+}
+
+.btn-primary:hover,
+.btn-edit-green:hover {
+  background-color: #119966;
+  border-color: #119966;
+}
+
+.btn-primary.disabled,
+.btn-edit-green.disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ========= TABLE BASE ========== */
+.table-sm td {
+  padding: 0.75rem 1rem;
+}
+
+.table td p {
+  margin: 0;
+}
+
+.table-bordered td,
+.table-bordered th {
+  border: 1px solid #7eb7a2;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f2fef9;
+}
+
+.table-striped tbody tr:nth-of-type(odd) td:not(:first-child) {
+  background-color: rgb(241, 251, 247);
+}
+
+/* ========= TABLE COLUMN UTILITIES ========== */
+
+/* Highlight First Column */
+.table-style-first-col td:first-child,
+.table-style-first-col th:first-child {
+  background-color: #d7f4e9;
+  color: #0c5d40;
+  font-weight: 600;
+  border-right: 2px solid #bce3d5;
+}
+
+/* Highlight Second Column */
+.table-style-second-col td:nth-child(2) {
+  background-color: #d7f4e9;
+  color: #0c5d40;
+  font-weight: 600;
+  border-right: 2px solid #bce3d5;
+}
+
+/* ========= FORMS ========== */
+.text-danger {
+  font-weight: bold;
+  color: #dc3545;
+}
+
+.form-control {
+  border-left: 1px solid #0f7e56;
+  border-right: 1px solid #0f7e56;
+  border-radius: 0.25rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-display {
+  padding: 0.5rem 0.75rem;
+  background-color: #f8f9fa;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+  min-height: 38px;
+  white-space: pre-line;
+}
+
+.select2 {
+  border-left: 1px solid #0f7e56;
+  border-right: 1px solid #0f7e56;
+  border-radius: 0.25rem; 
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ✅ Textareas always appear focused */
+textarea.form-control {
+  border: 1px solid #0f7e56;
+  box-shadow: none;
+  outline: none;
+}
+
+/* ✅ Optional: Slightly stronger glow on actual focus */
+textarea.form-control:focus {
+  border-color: #119966;
+  box-shadow: 0 0 0 0.15rem rgba(17, 153, 102, 0.35);
+  outline: none;
+}
+
+textarea::placeholder {
+  color: #a0a0a0;
+}
+
+/* ========= DOMAIN HIGHLIGHT BOX ========= */
+.domain-highlight-box {
+  background-color: #d7f4e9;
+  border-left: 5px solid #0f7e56;
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.domain-highlight-box strong {
+  color: #0c5d40;
+  font-size: 1.1rem;
+}
+
+.domain-highlight-box span {
+  display: inline-block;
+  margin-left: 0.5rem;
+  font-weight: 600;
+}
+
+/* ========= INDIVIDUAL RECOMMENDATION LIST ========= */
+.individual-list-box {
+  background-color: #f4fdf9;
+  border: 1px solid #bce3d5;
+  border-left: 5px solid #0f7e56;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+}
+
+.individual-list-box ul {
+  padding-left: 1.25rem;
+  margin-bottom: 0;
+}
+
+.individual-list-box li {
+  margin-bottom: 0.4rem;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.collapsible-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  /* Limit to 1 line */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: all 0.3s ease;
+}
+
+.collapsible-text.expanded {
+  -webkit-line-clamp: unset;
+  max-height: none;
+  overflow: visible;
+}
+
+.read-more-link {
+  display: inline-block;
+  color: #0f7e56;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 0.25rem;
+}

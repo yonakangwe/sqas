@@ -1,0 +1,17 @@
+{
+    "title": "School Quality Assurance System (SQAS)",
+    "school_information_label": "School Information",
+    "school_information_description": "Access School Informations.",
+    "schools_label": "School",
+    "schools_description": "Navigate to the 'Schools' section to discover all registered schools.",
+    "user_management_label": "User Management",
+    "user_management_description": " Access all user accounts and permissions.",
+    "assessment_label": "Assessment",
+    "assessment_description": "Access list of assessments conducted for the school.",
+    "staff_label": "Staff",
+    "staff_description": "Access  list of academic and non academic staff.",
+    "reports_label": "Reports",
+    "reports_description": "Access various assessments/ evaluations reports. ",
+    "teams_label": "Team",
+    "teams_description":"Visit team to Explore all teams you have access to"
+}

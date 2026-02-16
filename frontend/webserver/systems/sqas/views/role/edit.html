@@ -1,0 +1,54 @@
+{{define "css"}}
+
+{{ end }}
+{{define "content"}}
+<div class="container-fluid">
+
+    <div class="card">
+
+        <div class="card-header">
+            <div class="my-1 float-left">
+                <h5 class="my-1 float-left"><i class="fa-regular fa-pen-to-square"></i>&nbsp; {{trans
+                    "role.edit"}}</h5>
+                <br><br>
+            </div>
+            <div class="dropdown dropleft mb-3 mt-2 float-right">
+                <button class="btn btn-primary dropdown-toggle btn-sm" type="button" id="dropdownMenuButton"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    {{trans "universal_label.select_action"}}
+                </button>
+                <div class="dropdown-menu p-2" aria-labelledby="dropdownMenuButton"
+                    style="max-height: 200px; overflow-y: auto;">
+                    <a href="/library/role/list" class="dropdown-item btn btn-block bg-primary btn-sm">
+                        {{trans "role.show_all"}}
+                    </a>
+                    <a href="/library/role/create" class="dropdown-item btn btn-block bg-success btn-sm">
+                        {{trans "role.create"}}
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- /.card-header -->
+        <div class="card-body">
+            <form action="/library/role/update" method="post" class="form">
+                {{include "/sqas/views/role/form"}}
+
+                <div class="form-group">
+                    <div class="">
+                        <button type="submit" class="btn btn-primary btn-sm float-right">
+                            {{trans "role.update"}}
+                        </button>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+        <!-- /.card-body -->
+    </div>
+    <!-- /.card -->
+</div>
+{{end}}
+
+{{define "js"}}
+
+{{ end }}
