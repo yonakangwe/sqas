@@ -12,3 +12,4 @@
 {"L":"INFO","T":"2026-02-16T16:06:04+03:00","C":"/Users/kangwe/github/wizara_elimu/sqas/frontend/app.go:42","M":"sqas is shutting down .... 👋 !"}
 {"L":"INFO","T":"2026-02-16T16:32:29+03:00","C":"/Users/kangwe/github/wizara_elimu/sqas/frontend/app.go:42","M":"sqas is shutting down .... 👋 !"}
 {"L":"INFO","T":"2026-02-16T16:33:11+03:00","C":"/Users/kangwe/github/wizara_elimu/sqas/frontend/app.go:42","M":"sqas is shutting down .... 👋 !"}
+{"L":"INFO","T":"2026-02-17T16:59:08+03:00","C":"D:/go projects/sqas/frontend/app.go:42","M":"sqas is shutting down .... 👋 !"}
