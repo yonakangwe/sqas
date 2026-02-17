@@ -55,7 +55,8 @@ func StoreRole(c echo.Context) error {
 	}
 	service := role.NewService()
 	respCode, respMessage := service.CreateRole(c, &data)
-	if respCode != http.StatusAccepted {
+
+	if respCode != http.StatusCreated {
 		return echo.NewHTTPError(respCode)
 	}
 

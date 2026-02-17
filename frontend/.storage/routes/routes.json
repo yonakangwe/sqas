@@ -1,12 +1,17 @@
 [
   {
+    "method": "POST",
+    "path": "/library/role/update",
+    "name": "sqas/frontend/webserver/systems/sqas/controllers.UpdateRole"
+  },
+  {
     "method": "GET",
-    "path": "/downloads*",
+    "path": "/css*",
     "name": "github.com/labstack/echo/v4.(*Echo).Static.StaticDirectoryHandler.func1"
   },
   {
     "method": "GET",
-    "path": "/js*",
+    "path": "/downloads*",
     "name": "github.com/labstack/echo/v4.(*Echo).Static.StaticDirectoryHandler.func1"
   },
   {
@@ -21,36 +26,6 @@
   },
   {
     "method": "GET",
-    "path": "/library/role/create",
-    "name": "sqas/frontend/webserver/systems/sqas/controllers.CreateRole"
-  },
-  {
-    "method": "POST",
-    "path": "/library/role/store",
-    "name": "sqas/frontend/webserver/systems/sqas/controllers.StoreRole"
-  },
-  {
-    "method": "POST",
-    "path": "/library/role/update",
-    "name": "sqas/frontend/webserver/systems/sqas/controllers.UpdateRole"
-  },
-  {
-    "method": "GET",
-    "path": "/css*",
-    "name": "github.com/labstack/echo/v4.(*Echo).Static.StaticDirectoryHandler.func1"
-  },
-  {
-    "method": "GET",
-    "path": "/adminlte*",
-    "name": "github.com/labstack/echo/v4.(*Echo).Static.StaticDirectoryHandler.func1"
-  },
-  {
-    "method": "GET",
-    "path": "/library/role/list",
-    "name": "sqas/frontend/webserver/systems/sqas/controllers.ListRole"
-  },
-  {
-    "method": "GET",
     "path": "/library/role/edit/:id",
     "name": "sqas/frontend/webserver/systems/sqas/controllers.EditRole"
   },
@@ -61,7 +36,32 @@
   },
   {
     "method": "GET",
+    "path": "/adminlte*",
+    "name": "github.com/labstack/echo/v4.(*Echo).Static.StaticDirectoryHandler.func1"
+  },
+  {
+    "method": "GET",
     "path": "/images*",
     "name": "github.com/labstack/echo/v4.(*Echo).Static.StaticDirectoryHandler.func1"
+  },
+  {
+    "method": "GET",
+    "path": "/js*",
+    "name": "github.com/labstack/echo/v4.(*Echo).Static.StaticDirectoryHandler.func1"
+  },
+  {
+    "method": "GET",
+    "path": "/library/role/list",
+    "name": "sqas/frontend/webserver/systems/sqas/controllers.ListRole"
+  },
+  {
+    "method": "GET",
+    "path": "/library/role/create",
+    "name": "sqas/frontend/webserver/systems/sqas/controllers.CreateRole"
+  },
+  {
+    "method": "POST",
+    "path": "/library/role/store",
+    "name": "sqas/frontend/webserver/systems/sqas/controllers.StoreRole"
   }
 ]
